@@ -1,0 +1,96 @@
+.class {
+    padding: 80px 0;
+    background: #ecc49c;
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+
+        @media (max-width: 900px) {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+
+        .class_left {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+
+            input,
+            select {
+                width: 100%;
+                padding: 15px;
+                border: 1px solid #e9d6d6;
+                border-radius: 6px;
+                font-size: 16px;
+                outline: none;
+                background-color: whitesmoke;
+            }
+            input {
+                margin-bottom: 10px;
+            }
+            span {
+                font-size: 44px;
+                font-weight: 700;
+                color: $primary;
+            }
+            h2 {
+                font-size: 32px;
+                font-weight: 700;
+                color: #333;
+            }
+
+            button {
+                background: black;
+                color: #fff;
+                padding: 15px;
+                border-radius: 6px;
+                cursor: pointer;
+                font-weight: 600;
+                margin-top: 10px;
+                transition: 0.3s;
+
+                &:hover {
+                    background: $primary;
+                }
+            }
+        }
+
+        .class_right {
+            position: relative;
+            width: 100%;
+            height: 450px;
+            border-radius: 10px;
+            background-image: url("https://themewagon.github.io/cake/img/class-video.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            .play {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background: $primary;
+                width: 70px;
+                height: 70px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                font-size: 32px;
+                cursor: pointer;
+                transition: 0.3s;
+
+                &:hover {
+                    background: darken($primary, 15%);
+                }
+            }
+        }
+    }
+}

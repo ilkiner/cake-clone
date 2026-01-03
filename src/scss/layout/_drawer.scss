@@ -1,0 +1,53 @@
+.cart_drawer {
+    position: fixed;
+
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 9999;
+}
+
+.cart_drawer.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.cart_drawer_content {
+    position: absolute;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    right: -300px;
+    padding-left: 22px;
+    width: 400px;
+    height: 100%;
+    background: $primary;
+    color: rgb(233, 228, 228);
+    transition: right 0.3s ease;
+}
+
+.cart_drawer.active .cart_drawer_content {
+    right: 0;
+}
+.checkout_btn {
+    background: none;
+    border: 1px solid black;
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+    margin-left: -5px;
+    padding: 3px 10px;
+    border-radius: 30px;
+    color: whitesmoke;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background: black;
+        color: $primary;
+    }
+}

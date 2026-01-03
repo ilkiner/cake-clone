@@ -1,0 +1,130 @@
+.team {
+    padding: 80px 0;
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .team_header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 50px;
+
+        .title {
+            span {
+                font-size: 14px;
+                color: $primary;
+                letter-spacing: 2px;
+                font-weight: 600;
+            }
+            h2 {
+                font-size: 42px;
+                margin-top: 5px;
+                font-weight: 700;
+                color: #111;
+            }
+        }
+
+        .team_btn {
+            border: 2px solid #111;
+            padding: 10px 25px;
+            text-transform: uppercase;
+            color: #111;
+            font-weight: 600;
+            transition: 0.3s;
+            border-radius: 4px;
+
+            &:hover {
+                background: $primary;
+                color: #fff;
+                border-color: $primary;
+            }
+        }
+    }
+
+    .team_members {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 600px) {
+            grid-template-columns: 1fr;
+        }
+
+        .member {
+            text-align: center;
+            position: relative;
+            transition: 0.3s;
+
+            &:hover {
+                transform: translateY(-5px);
+
+                .item_social {
+                    opacity: 1;
+                    visibility: visible;
+                    transform: translate(-50%, 0);
+                }
+            }
+
+            .member_img {
+                height: 350px;
+                border-radius: 12px;
+                background-size: cover;
+                background-position: center;
+                margin-bottom: 15px;
+            }
+
+            h3 {
+                font-size: 20px;
+                margin-bottom: 3px;
+                font-weight: 600;
+            }
+            p {
+                font-size: 15px;
+                color: #666;
+                margin-bottom: 12px;
+            }
+
+            .item_social {
+                position: absolute;
+                display: flex;
+                gap: 12px;
+                left: 50%;
+                bottom: 85px;
+                background-color: whitesmoke;
+                transform: translate(-50%, 20px);
+                opacity: 0;
+                visibility: hidden;
+                transition: 0.4s ease;
+
+                a {
+                    font-size: 18px;
+                    color: #333;
+                    transition: 0.3s;
+
+                    &:hover {
+                        color: $primary;
+                    }
+                }
+            }
+        }
+
+        .member:nth-child(1) .member_img {
+            background-image: url("https://themewagon.github.io/cake/img/team/team-1.jpg");
+        }
+        .member:nth-child(2) .member_img {
+            background-image: url("https://themewagon.github.io/cake/img/team/team-2.jpg");
+        }
+        .member:nth-child(3) .member_img {
+            background-image: url("https://themewagon.github.io/cake/img/team/team-3.jpg");
+        }
+        .member:nth-child(4) .member_img {
+            background-image: url("https://themewagon.github.io/cake/img/team/team-4.jpg");
+        }
+    }
+}

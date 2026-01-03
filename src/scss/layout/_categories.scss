@@ -1,0 +1,87 @@
+/* ROOT */
+.categories-swiper {
+    width: 100%;
+    max-width: $container-width;
+    padding: 40px 0;
+    position: relative;
+
+    .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #000;
+        font-size: 18px;
+        .categories_item_icon {
+            font-size: 28px;
+            margin-bottom: 25px;
+            margin-top: 40px;
+            padding-top: 40px;
+            color: $primary;
+            border-radius: 50%;
+            border: 2px solid $primary;
+            width: 180px;
+            height: 180px;
+            padding: auto;
+            justify-content: center;
+            align-items: center;
+            display: block;
+
+            &:hover {
+                background: $primary;
+                color: #fff;
+                background-color: $primary;
+                cursor: pointer;
+                transition: 0.3s ease-in-out;
+            }
+        }
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        color: $primary;
+        width: 45px;
+        height: 45px;
+        background: #fff;
+        border-radius: 50%;
+        border: 2px solid $primary;
+
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+        top: 50%;
+        transform: translateY(-40%);
+        margin: -1px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        transition: all 0.5s ease-in-out;
+    }
+
+    .swiper-button-prev:after,
+    .swiper-button-next:after {
+        font-size: 20px;
+        color: $primary;
+    }
+
+    .swiper-button-prev:hover,
+    .swiper-button-next:hover {
+        background: green;
+    }
+
+    .swiper-button-prev:hover:after,
+    .swiper-button-next:hover:after {
+        color: #fff;
+    }
+}
+
+@media (max-width: 768px) {
+    .categories-swiper {
+        padding: 20px 0;
+
+        .swiper-button-prev,
+        .swiper-button-next {
+            width: 32px;
+            height: 32px;
+        }
+    }
+}

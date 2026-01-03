@@ -1,0 +1,88 @@
+.footer {
+    background-color: #303644f5;
+    padding: 60px 0;
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start; 
+        flex-wrap: wrap;
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            text-align: center;
+            gap: 30px;
+        }
+
+        .left_side {
+            flex: 1;
+            color: whitesmoke;
+        }
+
+        .logo {
+            flex: 2;
+            text-align: center;
+
+            margin-left: -100px;
+            img {
+                padding-left: 280px;
+            }
+
+            p {
+                color: #ccc;
+                margin: 15px 0;
+            }
+
+            .social_media {
+                display: flex;
+                justify-content: center;
+                gap: 12px;
+                margin-top: 15px;
+
+                a {
+                    width: 40px;
+                    height: 40px;
+                    border: 1px solid #fff;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: goldenrod;
+                    transition: 0.3s;
+
+                    &:hover {
+                        background-color: $primary;
+                        border-color: $primary;
+                        color: #fff;
+                    }
+                }
+            }
+        }
+
+        .right_side {
+            flex: 1;
+            margin-right: -100px;
+            form {
+                display: flex;
+                margin-top: 10px;
+
+                input {
+                    flex: 1;
+                    padding: 10px;
+                    border: none;
+                    outline: none;
+                }
+
+                button {
+                    background: $primary;
+                    border: none;
+                    padding: 0 15px;
+                    color: #fff;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}

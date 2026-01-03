@@ -1,0 +1,96 @@
+.instagram_spad {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: block;
+
+    .container {
+        display: grid;
+        max-width: 1200px;
+        margin: auto;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+    }
+    .left_side {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        text-align: left;
+        margin-bottom: 50px;
+        span {
+            font-size: 24px;
+            color: $primary;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        h2 {
+            font-size: 38px;
+            margin-top: 2px;
+            font-weight: 700;
+            color: #111;
+        }
+        h5 {
+            font-size: 16px;
+            color: #666;
+            margin-top: 15px;
+        }
+    }
+    .right_side {
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: space-between;
+        text-align: end;
+        margin: 15px;
+        gap: 20px;
+
+        .pic {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (max-width: 600px) {
+            grid-template-columns: 1fr;
+        }
+
+        .insta_pics {
+            overflow: hidden;
+            cursor: pointer;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            .pic_1,
+            .pic_2 {
+                width: 220px;
+
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+            .pic_3 {
+                width: 150px;
+
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+            .pic_4,
+            .pic_5 {
+                width: 180px;
+                height: 230px;
+                overflow: hidden;
+                object-fit: cover;
+                margin-top: 33px;
+
+                &:hover {
+                    transform: scale(1.1);
+                }
+            }
+            img {
+                width: 450px;
+                border-radius: 8px;
+            }
+        }
+    }
+}

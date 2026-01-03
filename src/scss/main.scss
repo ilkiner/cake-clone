@@ -1,0 +1,26 @@
+@import "variables";
+@import "mixins";
+@import "global";
+@import "remixicon/fonts/remixicon.css";
+
+// Base
+@import "base/reset";
+@import "base/typography";
+
+// Utils
+@import "utils/buttons";
+@import "utils/grid";
+@import "utils/animations";
+
+// Layout
+@import "layout/header";
+@import "layout/hero";
+@import "layout/about";
+@import "layout/categories";
+@import "layout/products";
+@import "layout/drawer";
+@import "layout/class";
+@import "layout/team";
+@import "layout/instagram";
+@import "layout/menu";
+@import "layout/footer";
