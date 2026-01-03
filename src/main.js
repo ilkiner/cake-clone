@@ -1,26 +1,17 @@
 import './scss/main.scss';
-import "./js/loadComponents.js";
 
-// Swiper core + Navigation import
 import Swiper from 'swiper';
 import { Navigation } from 'swiper/modules';
 
-// Swiper CSS
 import 'swiper/css';
 import 'swiper/css/navigation';
 
-import { initCart } from "./js/cart.js"; 
+import { loadComponent } from "./js/loadComponents.js";
+import { initCart } from "./js/cart.js";
 
-
-Swiper.use([Navigation]);  
-
-async function loadComponent(id, file) {
-  const html = await fetch(`/src/components/${file}`).then(res => res.text());
-  document.getElementById(id).innerHTML = html;
-}
+Swiper.use([Navigation]);
 
 async function initApp() {
-
   await loadComponent("header", "header.html");
   await loadComponent("hero", "hero.html");
   await loadComponent("about", "about.html");
@@ -28,12 +19,14 @@ async function initApp() {
   await loadComponent("products", "products.html");
   await loadComponent("drawer", "drawer.html");
 
-  initCart();  
+  initCart();
+
   await loadComponent("class", "class.html");
   await loadComponent("team", "team.html");
   await loadComponent("instagram", "instagram.html");
-  
- 
+  await loadComponent("menu", "menu.html");
+  await loadComponent("footer", "footer.html");
+
   new Swiper(".swiper", {
     slidesPerView: 5,
     spaceBetween: 40,
@@ -42,10 +35,8 @@ async function initApp() {
       prevEl: ".swiper-button-prev",
     },
   });
-
-  await loadComponent("menu", "menu.html");
-  await loadComponent("footer", "footer.html");
 }
 
 initApp();
+
 
